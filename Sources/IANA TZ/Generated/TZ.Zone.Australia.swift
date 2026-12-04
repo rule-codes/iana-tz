@@ -1,6 +1,5 @@
 extension TZ.Zone {
     public struct Australia: Sendable {
-        init() {}
     }
 }
 

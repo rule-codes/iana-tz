@@ -1,6 +1,5 @@
 extension TZ.Zone.America {
     public struct Kentucky: Sendable {
-        init() {}
     }
 }
 

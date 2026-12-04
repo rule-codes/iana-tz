@@ -3,10 +3,6 @@ public import Time
 extension TZ {
     public struct Zone {
         let index: Int
-
-        init(index: Int) {
-            self.index = index
-        }
     }
 }
 
