@@ -1,10 +1,10 @@
-extension TZ {
+extension IANA.TZ {
     public struct Link {
         public let name: String
-        public let zone: TZ.Zone
+        public let zone: IANA.TZ.Zone
     }
 }
 
-extension TZ.Link: Sendable {}
-extension TZ.Link: Equatable {}
-extension TZ.Link: Hashable {}
+extension IANA.TZ.Link: Sendable {}
+extension IANA.TZ.Link: Equatable {}
+extension IANA.TZ.Link: Hashable {}

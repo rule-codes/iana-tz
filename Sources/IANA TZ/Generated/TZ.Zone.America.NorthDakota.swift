@@ -1,10 +1,10 @@
-extension TZ.Zone.America {
+extension IANA.TZ.Zone.America {
     public struct NorthDakota: Sendable {
     }
 }
 
-extension TZ.Zone.America.NorthDakota {
-    public var beulah: TZ.Zone { .init(index: 107) }
-    public var center: TZ.Zone { .init(index: 108) }
-    public var newSalem: TZ.Zone { .init(index: 109) }
+extension IANA.TZ.Zone.America.NorthDakota {
+    public var beulah: IANA.TZ.Zone { .init(index: 107) }
+    public var center: IANA.TZ.Zone { .init(index: 108) }
+    public var newSalem: IANA.TZ.Zone { .init(index: 109) }
 }

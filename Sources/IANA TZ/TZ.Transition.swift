@@ -1,12 +1,12 @@
 public import Time
 
-extension TZ {
+extension IANA.TZ {
     public struct Transition {
         public let instant: Time.Instant
-        public let observance: TZ.Observance
+        public let observance: IANA.TZ.Observance
     }
 }
 
-extension TZ.Transition: Sendable {}
-extension TZ.Transition: Equatable {}
-extension TZ.Transition: Hashable {}
+extension IANA.TZ.Transition: Sendable {}
+extension IANA.TZ.Transition: Equatable {}
+extension IANA.TZ.Transition: Hashable {}

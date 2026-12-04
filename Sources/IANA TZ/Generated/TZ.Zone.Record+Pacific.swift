@@ -1,8 +1,8 @@
 internal import Calendar_Gregorian
 internal import Time
 
-extension TZ.Zone.Record {
-    static let pacificApia = TZ.Zone.Record(
+extension IANA.TZ.Zone.Record {
+    static let pacificApia = IANA.TZ.Zone.Record(
         name: "Pacific/Apia",
         observances: [
             .init(offset: .seconds(45184), isDaylightSaving: false, abbreviation: "LMT"),
@@ -26,7 +26,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(46800), isDaylightSaving: false, abbreviation: "+13"), daylight: nil)
     )
 
-    static let pacificAuckland = TZ.Zone.Record(
+    static let pacificAuckland = IANA.TZ.Zone.Record(
         name: "Pacific/Auckland",
         observances: [
             .init(offset: .seconds(41944), isDaylightSaving: false, abbreviation: "LMT"),
@@ -68,7 +68,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let pacificBougainville = TZ.Zone.Record(
+    static let pacificBougainville = IANA.TZ.Zone.Record(
         name: "Pacific/Bougainville",
         observances: [
             .init(offset: .seconds(37336), isDaylightSaving: false, abbreviation: "LMT"),
@@ -86,7 +86,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(39600), isDaylightSaving: false, abbreviation: "+11"), daylight: nil)
     )
 
-    static let pacificChatham = TZ.Zone.Record(
+    static let pacificChatham = IANA.TZ.Zone.Record(
         name: "Pacific/Chatham",
         observances: [
             .init(offset: .seconds(44028), isDaylightSaving: false, abbreviation: "LMT"),
@@ -122,7 +122,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let pacificEaster = TZ.Zone.Record(
+    static let pacificEaster = IANA.TZ.Zone.Record(
         name: "Pacific/Easter",
         observances: [
             .init(offset: .seconds(-26248), isDaylightSaving: false, abbreviation: "LMT"),
@@ -166,7 +166,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let pacificEfate = TZ.Zone.Record(
+    static let pacificEfate = IANA.TZ.Zone.Record(
         name: "Pacific/Efate",
         observances: [
             .init(offset: .seconds(40396), isDaylightSaving: false, abbreviation: "LMT"),
@@ -184,7 +184,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(39600), isDaylightSaving: false, abbreviation: "+11"), daylight: nil)
     )
 
-    static let pacificFakaofo = TZ.Zone.Record(
+    static let pacificFakaofo = IANA.TZ.Zone.Record(
         name: "Pacific/Fakaofo",
         observances: [
             .init(offset: .seconds(-41096), isDaylightSaving: false, abbreviation: "LMT"),
@@ -200,7 +200,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(46800), isDaylightSaving: false, abbreviation: "+13"), daylight: nil)
     )
 
-    static let pacificFiji = TZ.Zone.Record(
+    static let pacificFiji = IANA.TZ.Zone.Record(
         name: "Pacific/Fiji",
         observances: [
             .init(offset: .seconds(42944), isDaylightSaving: false, abbreviation: "LMT"),
@@ -220,7 +220,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(43200), isDaylightSaving: false, abbreviation: "+12"), daylight: nil)
     )
 
-    static let pacificGalapagos = TZ.Zone.Record(
+    static let pacificGalapagos = IANA.TZ.Zone.Record(
         name: "Pacific/Galapagos",
         observances: [
             .init(offset: .seconds(-21504), isDaylightSaving: false, abbreviation: "LMT"),
@@ -237,7 +237,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(-21600), isDaylightSaving: false, abbreviation: "-06"), daylight: nil)
     )
 
-    static let pacificGambier = TZ.Zone.Record(
+    static let pacificGambier = IANA.TZ.Zone.Record(
         name: "Pacific/Gambier",
         observances: [
             .init(offset: .seconds(-32388), isDaylightSaving: false, abbreviation: "LMT"),
@@ -248,7 +248,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(-32400), isDaylightSaving: false, abbreviation: "-09"), daylight: nil)
     )
 
-    static let pacificGuadalcanal = TZ.Zone.Record(
+    static let pacificGuadalcanal = IANA.TZ.Zone.Record(
         name: "Pacific/Guadalcanal",
         observances: [
             .init(offset: .seconds(38388), isDaylightSaving: false, abbreviation: "LMT"),
@@ -259,7 +259,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(39600), isDaylightSaving: false, abbreviation: "+11"), daylight: nil)
     )
 
-    static let pacificGuam = TZ.Zone.Record(
+    static let pacificGuam = IANA.TZ.Zone.Record(
         name: "Pacific/Guam",
         observances: [
             .init(offset: .seconds(-51660), isDaylightSaving: false, abbreviation: "LMT"),
@@ -280,7 +280,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(36000), isDaylightSaving: false, abbreviation: "ChST"), daylight: nil)
     )
 
-    static let pacificHonolulu = TZ.Zone.Record(
+    static let pacificHonolulu = IANA.TZ.Zone.Record(
         name: "Pacific/Honolulu",
         observances: [
             .init(offset: .seconds(-37886), isDaylightSaving: false, abbreviation: "LMT"),
@@ -299,7 +299,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(-36000), isDaylightSaving: false, abbreviation: "HST"), daylight: nil)
     )
 
-    static let pacificKanton = TZ.Zone.Record(
+    static let pacificKanton = IANA.TZ.Zone.Record(
         name: "Pacific/Kanton",
         observances: [
             .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "-00"),
@@ -316,7 +316,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(46800), isDaylightSaving: false, abbreviation: "+13"), daylight: nil)
     )
 
-    static let pacificKiritimati = TZ.Zone.Record(
+    static let pacificKiritimati = IANA.TZ.Zone.Record(
         name: "Pacific/Kiritimati",
         observances: [
             .init(offset: .seconds(-37760), isDaylightSaving: false, abbreviation: "LMT"),
@@ -333,7 +333,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(50400), isDaylightSaving: false, abbreviation: "+14"), daylight: nil)
     )
 
-    static let pacificKosrae = TZ.Zone.Record(
+    static let pacificKosrae = IANA.TZ.Zone.Record(
         name: "Pacific/Kosrae",
         observances: [
             .init(offset: .seconds(-47284), isDaylightSaving: false, abbreviation: "LMT"),
@@ -353,7 +353,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(39600), isDaylightSaving: false, abbreviation: "+11"), daylight: nil)
     )
 
-    static let pacificKwajalein = TZ.Zone.Record(
+    static let pacificKwajalein = IANA.TZ.Zone.Record(
         name: "Pacific/Kwajalein",
         observances: [
             .init(offset: .seconds(40160), isDaylightSaving: false, abbreviation: "LMT"),
@@ -372,7 +372,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(43200), isDaylightSaving: false, abbreviation: "+12"), daylight: nil)
     )
 
-    static let pacificMarquesas = TZ.Zone.Record(
+    static let pacificMarquesas = IANA.TZ.Zone.Record(
         name: "Pacific/Marquesas",
         observances: [
             .init(offset: .seconds(-33480), isDaylightSaving: false, abbreviation: "LMT"),
@@ -383,7 +383,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(-34200), isDaylightSaving: false, abbreviation: "-0930"), daylight: nil)
     )
 
-    static let pacificNauru = TZ.Zone.Record(
+    static let pacificNauru = IANA.TZ.Zone.Record(
         name: "Pacific/Nauru",
         observances: [
             .init(offset: .seconds(40060), isDaylightSaving: false, abbreviation: "LMT"),
@@ -400,7 +400,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(43200), isDaylightSaving: false, abbreviation: "+12"), daylight: nil)
     )
 
-    static let pacificNiue = TZ.Zone.Record(
+    static let pacificNiue = IANA.TZ.Zone.Record(
         name: "Pacific/Niue",
         observances: [
             .init(offset: .seconds(-40780), isDaylightSaving: false, abbreviation: "LMT"),
@@ -416,7 +416,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(-39600), isDaylightSaving: false, abbreviation: "-11"), daylight: nil)
     )
 
-    static let pacificNorfolk = TZ.Zone.Record(
+    static let pacificNorfolk = IANA.TZ.Zone.Record(
         name: "Pacific/Norfolk",
         observances: [
             .init(offset: .seconds(40312), isDaylightSaving: false, abbreviation: "LMT"),
@@ -442,7 +442,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let pacificNoumea = TZ.Zone.Record(
+    static let pacificNoumea = IANA.TZ.Zone.Record(
         name: "Pacific/Noumea",
         observances: [
             .init(offset: .seconds(39948), isDaylightSaving: false, abbreviation: "LMT"),
@@ -458,7 +458,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(39600), isDaylightSaving: false, abbreviation: "+11"), daylight: nil)
     )
 
-    static let pacificPagoPago = TZ.Zone.Record(
+    static let pacificPagoPago = IANA.TZ.Zone.Record(
         name: "Pacific/Pago_Pago",
         observances: [
             .init(offset: .seconds(45432), isDaylightSaving: false, abbreviation: "LMT"),
@@ -474,7 +474,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(-39600), isDaylightSaving: false, abbreviation: "SST"), daylight: nil)
     )
 
-    static let pacificPalau = TZ.Zone.Record(
+    static let pacificPalau = IANA.TZ.Zone.Record(
         name: "Pacific/Palau",
         observances: [
             .init(offset: .seconds(-54124), isDaylightSaving: false, abbreviation: "LMT"),
@@ -490,7 +490,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(32400), isDaylightSaving: false, abbreviation: "+09"), daylight: nil)
     )
 
-    static let pacificPitcairn = TZ.Zone.Record(
+    static let pacificPitcairn = IANA.TZ.Zone.Record(
         name: "Pacific/Pitcairn",
         observances: [
             .init(offset: .seconds(-31220), isDaylightSaving: false, abbreviation: "LMT"),
@@ -506,7 +506,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(-28800), isDaylightSaving: false, abbreviation: "-08"), daylight: nil)
     )
 
-    static let pacificPortMoresby = TZ.Zone.Record(
+    static let pacificPortMoresby = IANA.TZ.Zone.Record(
         name: "Pacific/Port_Moresby",
         observances: [
             .init(offset: .seconds(35320), isDaylightSaving: false, abbreviation: "LMT"),
@@ -522,7 +522,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(36000), isDaylightSaving: false, abbreviation: "+10"), daylight: nil)
     )
 
-    static let pacificRarotonga = TZ.Zone.Record(
+    static let pacificRarotonga = IANA.TZ.Zone.Record(
         name: "Pacific/Rarotonga",
         observances: [
             .init(offset: .seconds(48056), isDaylightSaving: false, abbreviation: "LMT"),
@@ -544,7 +544,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(-36000), isDaylightSaving: false, abbreviation: "-10"), daylight: nil)
     )
 
-    static let pacificTahiti = TZ.Zone.Record(
+    static let pacificTahiti = IANA.TZ.Zone.Record(
         name: "Pacific/Tahiti",
         observances: [
             .init(offset: .seconds(-35896), isDaylightSaving: false, abbreviation: "LMT"),
@@ -555,7 +555,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(-36000), isDaylightSaving: false, abbreviation: "-10"), daylight: nil)
     )
 
-    static let pacificTarawa = TZ.Zone.Record(
+    static let pacificTarawa = IANA.TZ.Zone.Record(
         name: "Pacific/Tarawa",
         observances: [
             .init(offset: .seconds(41524), isDaylightSaving: false, abbreviation: "LMT"),
@@ -566,7 +566,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(43200), isDaylightSaving: false, abbreviation: "+12"), daylight: nil)
     )
 
-    static let pacificTongatapu = TZ.Zone.Record(
+    static let pacificTongatapu = IANA.TZ.Zone.Record(
         name: "Pacific/Tongatapu",
         observances: [
             .init(offset: .seconds(44352), isDaylightSaving: false, abbreviation: "LMT"),

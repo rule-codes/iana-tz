@@ -1,8 +1,8 @@
 internal import Calendar_Gregorian
 internal import Time
 
-extension TZ.Zone.Record {
-    static let atlanticAzores = TZ.Zone.Record(
+extension IANA.TZ.Zone.Record {
+    static let atlanticAzores = IANA.TZ.Zone.Record(
         name: "Atlantic/Azores",
         observances: [
             .init(offset: .seconds(-6160), isDaylightSaving: false, abbreviation: "LMT"),
@@ -51,7 +51,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let atlanticBermuda = TZ.Zone.Record(
+    static let atlanticBermuda = IANA.TZ.Zone.Record(
         name: "Atlantic/Bermuda",
         observances: [
             .init(offset: .seconds(-15558), isDaylightSaving: false, abbreviation: "LMT"),
@@ -92,7 +92,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let atlanticCanary = TZ.Zone.Record(
+    static let atlanticCanary = IANA.TZ.Zone.Record(
         name: "Atlantic/Canary",
         observances: [
             .init(offset: .seconds(-3696), isDaylightSaving: false, abbreviation: "LMT"),
@@ -121,7 +121,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let atlanticCapeVerde = TZ.Zone.Record(
+    static let atlanticCapeVerde = IANA.TZ.Zone.Record(
         name: "Atlantic/Cape_Verde",
         observances: [
             .init(offset: .seconds(-5644), isDaylightSaving: false, abbreviation: "LMT"),
@@ -138,7 +138,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(-3600), isDaylightSaving: false, abbreviation: "-01"), daylight: nil)
     )
 
-    static let atlanticFaroe = TZ.Zone.Record(
+    static let atlanticFaroe = IANA.TZ.Zone.Record(
         name: "Atlantic/Faroe",
         observances: [
             .init(offset: .seconds(-1624), isDaylightSaving: false, abbreviation: "LMT"),
@@ -166,7 +166,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let atlanticMadeira = TZ.Zone.Record(
+    static let atlanticMadeira = IANA.TZ.Zone.Record(
         name: "Atlantic/Madeira",
         observances: [
             .init(offset: .seconds(-4056), isDaylightSaving: false, abbreviation: "LMT"),
@@ -214,7 +214,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let atlanticSouthGeorgia = TZ.Zone.Record(
+    static let atlanticSouthGeorgia = IANA.TZ.Zone.Record(
         name: "Atlantic/South_Georgia",
         observances: [
             .init(offset: .seconds(-8768), isDaylightSaving: false, abbreviation: "LMT"),
@@ -225,7 +225,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(-7200), isDaylightSaving: false, abbreviation: "-02"), daylight: nil)
     )
 
-    static let atlanticStanley = TZ.Zone.Record(
+    static let atlanticStanley = IANA.TZ.Zone.Record(
         name: "Atlantic/Stanley",
         observances: [
             .init(offset: .seconds(-13884), isDaylightSaving: false, abbreviation: "LMT"),

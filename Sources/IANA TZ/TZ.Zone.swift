@@ -1,18 +1,18 @@
 public import Time
 
-extension TZ {
+extension IANA.TZ {
     public struct Zone {
         let index: Int
     }
 }
 
-extension TZ.Zone {
-    public init(_ name: String) throws(TZ.Zone.Error) {
+extension IANA.TZ.Zone {
+    public init(_ name: String) throws(IANA.TZ.Zone.Error) {
         if let index = Record.all.firstIndex(where: { $0.name == name }) {
             self.init(index: index)
             return
         }
-        if let link = TZ.Link.allCases.first(where: { $0.name == name }) {
+        if let link = IANA.TZ.Link.allCases.first(where: { $0.name == name }) {
             self = link.zone
             return
         }
@@ -23,20 +23,20 @@ extension TZ.Zone {
 
     public var name: String { record.name }
 
-    public var initial: TZ.Observance { record.observances[0] }
+    public var initial: IANA.TZ.Observance { record.observances[0] }
 
-    public var transitions: [TZ.Transition] {
+    public var transitions: [IANA.TZ.Transition] {
         zip(record.instants, record.types).map { seconds, type in
-            TZ.Transition(
+            IANA.TZ.Transition(
                 instant: Time.Instant(secondsSinceUnixEpoch: seconds),
                 observance: record.observances[Int(type)]
             )
         }
     }
 
-    public var recurrence: TZ.Recurrence { record.recurrence }
+    public var recurrence: IANA.TZ.Recurrence { record.recurrence }
 
-    public func observance(at instant: Time.Instant) -> TZ.Observance {
+    public func observance(at instant: Time.Instant) -> IANA.TZ.Observance {
         let record = self.record
         let seconds = instant.secondsSinceUnixEpoch
         guard let last = record.instants.last, seconds < last else {
@@ -61,14 +61,14 @@ extension TZ.Zone {
     }
 }
 
-extension TZ.Zone: Sendable {}
-extension TZ.Zone: Equatable {}
-extension TZ.Zone: Hashable {}
+extension IANA.TZ.Zone: Sendable {}
+extension IANA.TZ.Zone: Equatable {}
+extension IANA.TZ.Zone: Hashable {}
 
-extension TZ.Zone: CaseIterable {
-    public static var allCases: [TZ.Zone] { Record.all.indices.map(TZ.Zone.init(index:)) }
+extension IANA.TZ.Zone: CaseIterable {
+    public static var allCases: [IANA.TZ.Zone] { Record.all.indices.map(IANA.TZ.Zone.init(index:)) }
 }
 
-extension TZ.Zone: CustomStringConvertible {
+extension IANA.TZ.Zone: CustomStringConvertible {
     public var description: String { name }
 }

@@ -1,5 +1,5 @@
-extension TZ.Zone.Record {
-    static let all: [TZ.Zone.Record] = [
+extension IANA.TZ.Zone.Record {
+    static let all: [IANA.TZ.Zone.Record] = [
         .africaAbidjan,
         .africaAlgiers,
         .africaBissau,
