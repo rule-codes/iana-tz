@@ -4,12 +4,12 @@ internal import Time
 
 extension TZ.Recurrence {
     public struct Rule {
-        public let month: Gregorian.Month
+        public let month: Calendar.Gregorian.Month
         public let week: Week
-        public let weekday: Gregorian.Weekday
+        public let weekday: Calendar.Gregorian.Weekday
         public let time: Swift.Duration
 
-        public init(month: Gregorian.Month, week: Week, weekday: Gregorian.Weekday, time: Swift.Duration) {
+        public init(month: Calendar.Gregorian.Month, week: Week, weekday: Calendar.Gregorian.Weekday, time: Swift.Duration) {
             self.month = month
             self.week = week
             self.weekday = weekday
@@ -19,30 +19,30 @@ extension TZ.Recurrence {
 }
 
 extension TZ.Recurrence.Rule {
-    public func date(in year: Gregorian.Year) -> Gregorian.Date? {
-        let days = Gregorian.daysInMonth(year, month)
+    public func date(in year: Calendar.Gregorian.Year) -> Calendar.Gregorian.Date? {
+        let days = Calendar.Gregorian.daysInMonth(year, month)
         let target = weekday.number
-        do throws(Gregorian.Month.Day.Error) {
+        do throws(Calendar.Gregorian.Month.Day.Error) {
             let day: Int
             switch week {
             case .last:
-                let last = try Gregorian.Date(year: year, month: month, day: days).weekday.number
+                let last = try Calendar.Gregorian.Date(year: year, month: month, day: days).weekday.number
                 day = days - (last - target + 7) % 7
 
             default:
-                let first = try Gregorian.Date(year: year, month: month, day: 1).weekday.number
+                let first = try Calendar.Gregorian.Date(year: year, month: month, day: 1).weekday.number
                 day = 1 + (target - first + 7) % 7 + 7 * week.index
             }
-            return try Gregorian.Date(year: year, month: month, day: day)
+            return try Calendar.Gregorian.Date(year: year, month: month, day: day)
         } catch {
             return nil
         }
     }
 
-    func instant(in year: Gregorian.Year, offset: Time.Zone) -> Time.Instant? {
+    func instant(in year: Calendar.Gregorian.Year, offset: Time.Zone) -> Time.Instant? {
         guard let date = date(in: year) else { return nil }
-        do throws(Gregorian.Conversion.Error) {
-            let midnight = try Gregorian.DateTime(date: date).instant(in: offset)
+        do throws(Calendar.Gregorian.Conversion.Error) {
+            let midnight = try Calendar.Gregorian.DateTime(date: date).instant(in: offset)
             do throws(Time.Instant.Error) {
                 return try midnight.advanced(exactly: time)
             } catch {
@@ -54,9 +54,9 @@ extension TZ.Recurrence.Rule {
     }
 }
 
-extension Gregorian.Weekday {
+extension Calendar.Gregorian.Weekday {
     fileprivate var number: Int {
-        Gregorian.Weekday.allCases.firstIndex(of: self) ?? 0
+        Calendar.Gregorian.Weekday.allCases.firstIndex(of: self) ?? 0
     }
 }
 

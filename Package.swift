@@ -16,8 +16,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/rule-codes/time", branch: "main"),
-        .package(url: "https://github.com/rule-codes/calendar", branch: "main"),
-        .package(url: "https://github.com/rule-codes/calendar-gregorian", branch: "main"),
+        .package(url: "https://github.com/rule-codes/calendar", branch: "main", traits: ["Gregorian"]),
     ],
     targets: [
         .target(
@@ -25,7 +24,7 @@ let package = Package(
             dependencies: [
                 .product(name: "Time", package: "time"),
                 .product(name: "Calendar", package: "calendar"),
-                .product(name: "Calendar Gregorian", package: "calendar-gregorian"),
+                .product(name: "Calendar Gregorian", package: "calendar"),
             ]
         ),
         .testTarget(
@@ -34,7 +33,7 @@ let package = Package(
                 .target(name: "IANA TZ"),
                 .product(name: "Time", package: "time"),
                 .product(name: "Calendar", package: "calendar"),
-                .product(name: "Calendar Gregorian", package: "calendar-gregorian"),
+                .product(name: "Calendar Gregorian", package: "calendar"),
             ]
         ),
     ],

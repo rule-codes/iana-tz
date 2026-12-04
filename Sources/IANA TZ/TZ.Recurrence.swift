@@ -17,7 +17,7 @@ extension TZ {
 extension TZ.Recurrence {
     public func observance(at instant: Time.Instant) -> TZ.Observance {
         guard let daylight else { return standard }
-        let date = Gregorian.DateTime(instant).date
+        let date = Calendar.Gregorian.DateTime(instant).date
         let changes = [-1, 0, 1].compactMap { date.year(shifted: $0) }.flatMap { year in
             [
                 (at: daylight.start.instant(in: year, offset: standard.offset), after: daylight.observance),
@@ -31,9 +31,9 @@ extension TZ.Recurrence {
     }
 }
 
-extension Gregorian.Date {
-    fileprivate func year(shifted years: Int) -> Gregorian.Year? {
-        do throws(Calendar::Calendar<Gregorian.Date>.Error) {
+extension Calendar.Gregorian.Date {
+    fileprivate func year(shifted years: Int) -> Calendar.Gregorian.Year? {
+        do throws(Calendar::Calendar.System<Calendar.Gregorian.Date>.Error) {
             return try adding(years: years).year
         } catch {
             return nil
