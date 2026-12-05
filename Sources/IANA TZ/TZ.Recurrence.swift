@@ -17,7 +17,7 @@ extension IANA.TZ {
 extension IANA.TZ.Recurrence {
     public func observance(at instant: Time.Instant) -> IANA.TZ.Observance {
         guard let daylight else { return standard }
-        let date = Calendar.Gregorian.DateTime(instant).date
+        let date = Calendar.Gregorian.Moment(instant).date
         let changes = [-1, 0, 1].compactMap { date.year(shifted: $0) }.flatMap { year in
             [
                 (at: daylight.start.instant(in: year, offset: standard.offset), after: daylight.observance),

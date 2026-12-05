@@ -6,10 +6,10 @@ extension IANA.TZ.Recurrence {
     public struct Rule {
         public let month: Calendar.Gregorian.Month
         public let week: Week
-        public let weekday: Calendar.Gregorian.Weekday
+        public let weekday: Calendar.Gregorian.Week.Day
         public let time: Swift.Duration
 
-        public init(month: Calendar.Gregorian.Month, week: Week, weekday: Calendar.Gregorian.Weekday, time: Swift.Duration) {
+        public init(month: Calendar.Gregorian.Month, week: Week, weekday: Calendar.Gregorian.Week.Day, time: Swift.Duration) {
             self.month = month
             self.week = week
             self.weekday = weekday
@@ -20,7 +20,7 @@ extension IANA.TZ.Recurrence {
 
 extension IANA.TZ.Recurrence.Rule {
     public func date(in year: Calendar.Gregorian.Year) -> Calendar.Gregorian.Date? {
-        let days = Calendar.Gregorian.daysInMonth(year, month)
+        let days = Calendar.Gregorian.days(in: year)[Int(month) - 1]
         let target = weekday.number
         do throws(Calendar.Gregorian.Month.Day.Error) {
             let day: Int
@@ -42,7 +42,7 @@ extension IANA.TZ.Recurrence.Rule {
     func instant(in year: Calendar.Gregorian.Year, offset: Time.Zone) -> Time.Instant? {
         guard let date = date(in: year) else { return nil }
         do throws(Calendar.Gregorian.Conversion.Error) {
-            let midnight = try Calendar.Gregorian.DateTime(date: date).instant(in: offset)
+            let midnight = try Calendar.Gregorian.Moment(date: date).instant(in: offset)
             do throws(Time.Instant.Error) {
                 return try midnight.advanced(exactly: time)
             } catch {
@@ -54,9 +54,9 @@ extension IANA.TZ.Recurrence.Rule {
     }
 }
 
-extension Calendar.Gregorian.Weekday {
+extension Calendar.Gregorian.Week.Day {
     fileprivate var number: Int {
-        Calendar.Gregorian.Weekday.allCases.firstIndex(of: self) ?? 0
+        Calendar.Gregorian.Week.Day.allCases.firstIndex(of: self) ?? 0
     }
 }
 

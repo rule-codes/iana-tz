@@ -26,7 +26,7 @@ extension `Calendar.Gregorian Tests`.Test.Unit {
 
     @Test
     func `a local time in New York is an exact instant`() throws {
-        let local = try Calendar.Gregorian.DateTime(year: 2026, month: .november, day: 10, hour: 9, minute: 30)
+        let local = try Calendar.Gregorian.Moment(year: 2026, month: .november, day: 10, hour: 9, minute: 30)
         #expect(try local.instant(in: .america.newYork).seconds == 1_794_321_000)
         #expect(try Time.Instant(secondsSinceUnixEpoch: 1_794_321_000).gregorian(in: .america.newYork) == local)
     }
@@ -36,13 +36,13 @@ extension `Calendar.Gregorian Tests`.Test.`Edge Case` {
 
     @Test
     func `a repeated local time resolves to the earlier instant`() throws {
-        let local = try Calendar.Gregorian.DateTime(year: 2026, month: .november, day: 1, hour: 1, minute: 30)
+        let local = try Calendar.Gregorian.Moment(year: 2026, month: .november, day: 1, hour: 1, minute: 30)
         #expect(try local.instant(in: .america.newYork).seconds == 1_793_511_000)
     }
 
     @Test
     func `a skipped local time resolves to the later instant`() throws {
-        let local = try Calendar.Gregorian.DateTime(year: 2026, month: .march, day: 8, hour: 2, minute: 30)
+        let local = try Calendar.Gregorian.Moment(year: 2026, month: .march, day: 8, hour: 2, minute: 30)
         let instant = try local.instant(in: .america.newYork)
         #expect(instant.seconds == 1_772_955_000)
         #expect(try instant.gregorian(in: .america.newYork).hour.value == 3)
