@@ -133,7 +133,7 @@ extension `TZ.Observance Tests`.Test.`Edge Case` {
     func `before the first transition the initial observance holds`() {
         for zone in TZ.Zone.allCases {
             guard let first = zone.transitions.first else { continue }
-            let before = Time.Instant(secondsSinceUnixEpoch: first.instant.secondsSinceUnixEpoch - 1)
+            let before = Time.Instant(secondsSinceUnixEpoch: first.instant.seconds - 1)
             #expect(zone.observance(at: before) == zone.initial, "\(zone)")
             #expect(zone.observance(at: first.instant) == first.observance, "\(zone)")
         }

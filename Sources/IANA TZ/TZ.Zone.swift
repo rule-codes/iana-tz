@@ -42,7 +42,7 @@ extension TZ.Zone {
 
     public func observance(at instant: Time.Instant) -> TZ.Observance {
         let record = self.record
-        let seconds = instant.secondsSinceUnixEpoch
+        let seconds = instant.seconds
         guard let last = record.instants.last, seconds < last else {
             return record.recurrence.observance(at: instant)
         }
