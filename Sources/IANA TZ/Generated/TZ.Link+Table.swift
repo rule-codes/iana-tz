@@ -1,5 +1,5 @@
-extension TZ.Link {
-    public static let allCases: [TZ.Link] = [
+extension IANA.TZ.Link {
+    public static let allCases: [IANA.TZ.Link] = [
         .init(name: "Africa/Accra", zone: .init(index: 0)),
         .init(name: "Africa/Addis_Ababa", zone: .init(index: 13)),
         .init(name: "Africa/Asmara", zone: .init(index: 13)),

@@ -1,8 +1,8 @@
 internal import Calendar_Gregorian
 internal import Time
 
-extension TZ.Zone.Record {
-    static let antarcticaCasey = TZ.Zone.Record(
+extension IANA.TZ.Zone.Record {
+    static let antarcticaCasey = IANA.TZ.Zone.Record(
         name: "Antarctica/Casey",
         observances: [
             .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "-00"),
@@ -20,7 +20,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(28800), isDaylightSaving: false, abbreviation: "+08"), daylight: nil)
     )
 
-    static let antarcticaDavis = TZ.Zone.Record(
+    static let antarcticaDavis = IANA.TZ.Zone.Record(
         name: "Antarctica/Davis",
         observances: [
             .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "-00"),
@@ -36,7 +36,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(25200), isDaylightSaving: false, abbreviation: "+07"), daylight: nil)
     )
 
-    static let antarcticaMacquarie = TZ.Zone.Record(
+    static let antarcticaMacquarie = IANA.TZ.Zone.Record(
         name: "Antarctica/Macquarie",
         observances: [
             .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "-00"),
@@ -73,7 +73,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let antarcticaMawson = TZ.Zone.Record(
+    static let antarcticaMawson = IANA.TZ.Zone.Record(
         name: "Antarctica/Mawson",
         observances: [
             .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "-00"),
@@ -89,7 +89,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(18000), isDaylightSaving: false, abbreviation: "+05"), daylight: nil)
     )
 
-    static let antarcticaPalmer = TZ.Zone.Record(
+    static let antarcticaPalmer = IANA.TZ.Zone.Record(
         name: "Antarctica/Palmer",
         observances: [
             .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "-00"),
@@ -120,7 +120,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(-10800), isDaylightSaving: false, abbreviation: "-03"), daylight: nil)
     )
 
-    static let antarcticaRothera = TZ.Zone.Record(
+    static let antarcticaRothera = IANA.TZ.Zone.Record(
         name: "Antarctica/Rothera",
         observances: [
             .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "-00"),
@@ -131,7 +131,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(-10800), isDaylightSaving: false, abbreviation: "-03"), daylight: nil)
     )
 
-    static let antarcticaTroll = TZ.Zone.Record(
+    static let antarcticaTroll = IANA.TZ.Zone.Record(
         name: "Antarctica/Troll",
         observances: [
             .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "-00"),
@@ -154,7 +154,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let antarcticaVostok = TZ.Zone.Record(
+    static let antarcticaVostok = IANA.TZ.Zone.Record(
         name: "Antarctica/Vostok",
         observances: [
             .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "-00"),

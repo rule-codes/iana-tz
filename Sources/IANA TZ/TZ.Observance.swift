@@ -1,6 +1,6 @@
 public import Time
 
-extension TZ {
+extension IANA.TZ {
     public struct Observance {
         public let offset: Time.Zone
         public let isDaylightSaving: Bool
@@ -14,6 +14,6 @@ extension TZ {
     }
 }
 
-extension TZ.Observance: Sendable {}
-extension TZ.Observance: Equatable {}
-extension TZ.Observance: Hashable {}
+extension IANA.TZ.Observance: Sendable {}
+extension IANA.TZ.Observance: Equatable {}
+extension IANA.TZ.Observance: Hashable {}

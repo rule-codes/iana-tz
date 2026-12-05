@@ -1,8 +1,8 @@
 internal import Calendar_Gregorian
 internal import Time
 
-extension TZ.Zone.Record {
-    static let indianChagos = TZ.Zone.Record(
+extension IANA.TZ.Zone.Record {
+    static let indianChagos = IANA.TZ.Zone.Record(
         name: "Indian/Chagos",
         observances: [
             .init(offset: .seconds(17380), isDaylightSaving: false, abbreviation: "LMT"),
@@ -18,7 +18,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(21600), isDaylightSaving: false, abbreviation: "+06"), daylight: nil)
     )
 
-    static let indianMaldives = TZ.Zone.Record(
+    static let indianMaldives = IANA.TZ.Zone.Record(
         name: "Indian/Maldives",
         observances: [
             .init(offset: .seconds(17640), isDaylightSaving: false, abbreviation: "LMT"),
@@ -34,7 +34,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(18000), isDaylightSaving: false, abbreviation: "+05"), daylight: nil)
     )
 
-    static let indianMauritius = TZ.Zone.Record(
+    static let indianMauritius = IANA.TZ.Zone.Record(
         name: "Indian/Mauritius",
         observances: [
             .init(offset: .seconds(13800), isDaylightSaving: false, abbreviation: "LMT"),

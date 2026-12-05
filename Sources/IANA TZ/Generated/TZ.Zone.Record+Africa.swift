@@ -1,8 +1,8 @@
 internal import Calendar_Gregorian
 internal import Time
 
-extension TZ.Zone.Record {
-    static let africaAbidjan = TZ.Zone.Record(
+extension IANA.TZ.Zone.Record {
+    static let africaAbidjan = IANA.TZ.Zone.Record(
         name: "Africa/Abidjan",
         observances: [
             .init(offset: .seconds(-968), isDaylightSaving: false, abbreviation: "LMT"),
@@ -13,7 +13,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "GMT"), daylight: nil)
     )
 
-    static let africaAlgiers = TZ.Zone.Record(
+    static let africaAlgiers = IANA.TZ.Zone.Record(
         name: "Africa/Algiers",
         observances: [
             .init(offset: .seconds(732), isDaylightSaving: false, abbreviation: "LMT"),
@@ -37,7 +37,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(3600), isDaylightSaving: false, abbreviation: "CET"), daylight: nil)
     )
 
-    static let africaBissau = TZ.Zone.Record(
+    static let africaBissau = IANA.TZ.Zone.Record(
         name: "Africa/Bissau",
         observances: [
             .init(offset: .seconds(-3740), isDaylightSaving: false, abbreviation: "LMT"),
@@ -53,7 +53,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "GMT"), daylight: nil)
     )
 
-    static let africaCairo = TZ.Zone.Record(
+    static let africaCairo = IANA.TZ.Zone.Record(
         name: "Africa/Cairo",
         observances: [
             .init(offset: .seconds(7509), isDaylightSaving: false, abbreviation: "LMT"),
@@ -97,7 +97,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let africaCasablanca = TZ.Zone.Record(
+    static let africaCasablanca = IANA.TZ.Zone.Record(
         name: "Africa/Casablanca",
         observances: [
             .init(offset: .seconds(-1820), isDaylightSaving: false, abbreviation: "LMT"),
@@ -125,7 +125,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "+00"), daylight: nil)
     )
 
-    static let africaCeuta = TZ.Zone.Record(
+    static let africaCeuta = IANA.TZ.Zone.Record(
         name: "Africa/Ceuta",
         observances: [
             .init(offset: .seconds(-1276), isDaylightSaving: false, abbreviation: "LMT"),
@@ -156,7 +156,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let africaElAaiun = TZ.Zone.Record(
+    static let africaElAaiun = IANA.TZ.Zone.Record(
         name: "Africa/El_Aaiun",
         observances: [
             .init(offset: .seconds(-3168), isDaylightSaving: false, abbreviation: "LMT"),
@@ -184,7 +184,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "+00"), daylight: nil)
     )
 
-    static let africaJohannesburg = TZ.Zone.Record(
+    static let africaJohannesburg = IANA.TZ.Zone.Record(
         name: "Africa/Johannesburg",
         observances: [
             .init(offset: .seconds(6720), isDaylightSaving: false, abbreviation: "LMT"),
@@ -201,7 +201,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(7200), isDaylightSaving: false, abbreviation: "SAST"), daylight: nil)
     )
 
-    static let africaJuba = TZ.Zone.Record(
+    static let africaJuba = IANA.TZ.Zone.Record(
         name: "Africa/Juba",
         observances: [
             .init(offset: .seconds(7588), isDaylightSaving: false, abbreviation: "LMT"),
@@ -223,7 +223,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(7200), isDaylightSaving: false, abbreviation: "CAT"), daylight: nil)
     )
 
-    static let africaKhartoum = TZ.Zone.Record(
+    static let africaKhartoum = IANA.TZ.Zone.Record(
         name: "Africa/Khartoum",
         observances: [
             .init(offset: .seconds(7808), isDaylightSaving: false, abbreviation: "LMT"),
@@ -245,7 +245,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(7200), isDaylightSaving: false, abbreviation: "CAT"), daylight: nil)
     )
 
-    static let africaLagos = TZ.Zone.Record(
+    static let africaLagos = IANA.TZ.Zone.Record(
         name: "Africa/Lagos",
         observances: [
             .init(offset: .seconds(815), isDaylightSaving: false, abbreviation: "LMT"),
@@ -262,7 +262,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(3600), isDaylightSaving: false, abbreviation: "WAT"), daylight: nil)
     )
 
-    static let africaMaputo = TZ.Zone.Record(
+    static let africaMaputo = IANA.TZ.Zone.Record(
         name: "Africa/Maputo",
         observances: [
             .init(offset: .seconds(7818), isDaylightSaving: false, abbreviation: "LMT"),
@@ -273,7 +273,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(7200), isDaylightSaving: false, abbreviation: "CAT"), daylight: nil)
     )
 
-    static let africaMonrovia = TZ.Zone.Record(
+    static let africaMonrovia = IANA.TZ.Zone.Record(
         name: "Africa/Monrovia",
         observances: [
             .init(offset: .seconds(-2588), isDaylightSaving: false, abbreviation: "LMT"),
@@ -290,7 +290,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "GMT"), daylight: nil)
     )
 
-    static let africaNairobi = TZ.Zone.Record(
+    static let africaNairobi = IANA.TZ.Zone.Record(
         name: "Africa/Nairobi",
         observances: [
             .init(offset: .seconds(8836), isDaylightSaving: false, abbreviation: "LMT"),
@@ -307,7 +307,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(10800), isDaylightSaving: false, abbreviation: "EAT"), daylight: nil)
     )
 
-    static let africaNdjamena = TZ.Zone.Record(
+    static let africaNdjamena = IANA.TZ.Zone.Record(
         name: "Africa/Ndjamena",
         observances: [
             .init(offset: .seconds(3612), isDaylightSaving: false, abbreviation: "LMT"),
@@ -323,7 +323,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(3600), isDaylightSaving: false, abbreviation: "WAT"), daylight: nil)
     )
 
-    static let africaSaoTome = TZ.Zone.Record(
+    static let africaSaoTome = IANA.TZ.Zone.Record(
         name: "Africa/Sao_Tome",
         observances: [
             .init(offset: .seconds(1616), isDaylightSaving: false, abbreviation: "LMT"),
@@ -340,7 +340,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "GMT"), daylight: nil)
     )
 
-    static let africaTripoli = TZ.Zone.Record(
+    static let africaTripoli = IANA.TZ.Zone.Record(
         name: "Africa/Tripoli",
         observances: [
             .init(offset: .seconds(3164), isDaylightSaving: false, abbreviation: "LMT"),
@@ -361,7 +361,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(7200), isDaylightSaving: false, abbreviation: "EET"), daylight: nil)
     )
 
-    static let africaTunis = TZ.Zone.Record(
+    static let africaTunis = IANA.TZ.Zone.Record(
         name: "Africa/Tunis",
         observances: [
             .init(offset: .seconds(2444), isDaylightSaving: false, abbreviation: "LMT"),
@@ -383,7 +383,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(3600), isDaylightSaving: false, abbreviation: "CET"), daylight: nil)
     )
 
-    static let africaWindhoek = TZ.Zone.Record(
+    static let africaWindhoek = IANA.TZ.Zone.Record(
         name: "Africa/Windhoek",
         observances: [
             .init(offset: .seconds(4104), isDaylightSaving: false, abbreviation: "LMT"),

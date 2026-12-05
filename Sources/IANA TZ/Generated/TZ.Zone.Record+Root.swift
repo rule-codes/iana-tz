@@ -1,8 +1,8 @@
 internal import Calendar_Gregorian
 internal import Time
 
-extension TZ.Zone.Record {
-    static let cst6cdt = TZ.Zone.Record(
+extension IANA.TZ.Zone.Record {
+    static let cst6cdt = IANA.TZ.Zone.Record(
         name: "CST6CDT",
         observances: [
             .init(offset: .seconds(-21600), isDaylightSaving: false, abbreviation: "CST"),
@@ -38,7 +38,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let est5edt = TZ.Zone.Record(
+    static let est5edt = IANA.TZ.Zone.Record(
         name: "EST5EDT",
         observances: [
             .init(offset: .seconds(-18000), isDaylightSaving: false, abbreviation: "EST"),
@@ -74,7 +74,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let factory = TZ.Zone.Record(
+    static let factory = IANA.TZ.Zone.Record(
         name: "Factory",
         observances: [.init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "-00")],
         instants: [],
@@ -82,7 +82,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(0), isDaylightSaving: false, abbreviation: "-00"), daylight: nil)
     )
 
-    static let mst7mdt = TZ.Zone.Record(
+    static let mst7mdt = IANA.TZ.Zone.Record(
         name: "MST7MDT",
         observances: [
             .init(offset: .seconds(-25200), isDaylightSaving: false, abbreviation: "MST"),
@@ -118,7 +118,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let pst8pdt = TZ.Zone.Record(
+    static let pst8pdt = IANA.TZ.Zone.Record(
         name: "PST8PDT",
         observances: [
             .init(offset: .seconds(-28800), isDaylightSaving: false, abbreviation: "PST"),

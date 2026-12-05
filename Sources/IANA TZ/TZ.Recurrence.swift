@@ -2,20 +2,20 @@ internal import Calendar
 internal import Calendar_Gregorian
 public import Time
 
-extension TZ {
+extension IANA.TZ {
     public struct Recurrence {
-        public let standard: TZ.Observance
+        public let standard: IANA.TZ.Observance
         public let daylight: Daylight?
 
-        public init(standard: TZ.Observance, daylight: Daylight?) {
+        public init(standard: IANA.TZ.Observance, daylight: Daylight?) {
             self.standard = standard
             self.daylight = daylight
         }
     }
 }
 
-extension TZ.Recurrence {
-    public func observance(at instant: Time.Instant) -> TZ.Observance {
+extension IANA.TZ.Recurrence {
+    public func observance(at instant: Time.Instant) -> IANA.TZ.Observance {
         guard let daylight else { return standard }
         let date = Calendar.Gregorian.DateTime(instant).date
         let changes = [-1, 0, 1].compactMap { date.year(shifted: $0) }.flatMap { year in
@@ -41,6 +41,6 @@ extension Calendar.Gregorian.Date {
     }
 }
 
-extension TZ.Recurrence: Sendable {}
-extension TZ.Recurrence: Equatable {}
-extension TZ.Recurrence: Hashable {}
+extension IANA.TZ.Recurrence: Sendable {}
+extension IANA.TZ.Recurrence: Equatable {}
+extension IANA.TZ.Recurrence: Hashable {}

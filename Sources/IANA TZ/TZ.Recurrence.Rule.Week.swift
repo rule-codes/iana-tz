@@ -1,4 +1,4 @@
-extension TZ.Recurrence.Rule {
+extension IANA.TZ.Recurrence.Rule {
     public enum Week {
         case first
         case second
@@ -8,7 +8,7 @@ extension TZ.Recurrence.Rule {
     }
 }
 
-extension TZ.Recurrence.Rule.Week {
+extension IANA.TZ.Recurrence.Rule.Week {
     var index: Int {
         switch self {
         case .first: 0
@@ -20,7 +20,7 @@ extension TZ.Recurrence.Rule.Week {
     }
 }
 
-extension TZ.Recurrence.Rule.Week: Sendable {}
-extension TZ.Recurrence.Rule.Week: Equatable {}
-extension TZ.Recurrence.Rule.Week: Hashable {}
-extension TZ.Recurrence.Rule.Week: CaseIterable {}
+extension IANA.TZ.Recurrence.Rule.Week: Sendable {}
+extension IANA.TZ.Recurrence.Rule.Week: Equatable {}
+extension IANA.TZ.Recurrence.Rule.Week: Hashable {}
+extension IANA.TZ.Recurrence.Rule.Week: CaseIterable {}

@@ -15,6 +15,7 @@ let package = Package(
         .library(name: "IANA TZ", targets: ["IANA TZ"])
     ],
     dependencies: [
+        .package(url: "https://github.com/rule-codes/iana", branch: "main"),
         .package(url: "https://github.com/rule-codes/time", branch: "main"),
         .package(url: "https://github.com/rule-codes/calendar", branch: "main", traits: ["Gregorian"]),
     ],
@@ -22,6 +23,7 @@ let package = Package(
         .target(
             name: "IANA TZ",
             dependencies: [
+                .product(name: "IANA", package: "iana"),
                 .product(name: "Time", package: "time"),
                 .product(name: "Calendar", package: "calendar"),
                 .product(name: "Calendar Gregorian", package: "calendar"),

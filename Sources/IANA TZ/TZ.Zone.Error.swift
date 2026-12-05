@@ -1,9 +1,9 @@
-extension TZ.Zone {
+extension IANA.TZ.Zone {
     public enum Error: Swift.Error {
         case unknown(String)
     }
 }
 
-extension TZ.Zone.Error: Sendable {}
-extension TZ.Zone.Error: Equatable {}
-extension TZ.Zone.Error: Hashable {}
+extension IANA.TZ.Zone.Error: Sendable {}
+extension IANA.TZ.Zone.Error: Equatable {}
+extension IANA.TZ.Zone.Error: Hashable {}

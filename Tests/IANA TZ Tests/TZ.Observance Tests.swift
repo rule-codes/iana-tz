@@ -2,12 +2,12 @@ import IANA_TZ
 import Testing
 import Time
 
-private func observance(_ zone: TZ.Zone, _ seconds: Int64) -> TZ.Observance {
+private func observance(_ zone: IANA.TZ.Zone, _ seconds: Int64) -> IANA.TZ.Observance {
     zone.observance(at: Time.Instant(secondsSinceUnixEpoch: seconds))
 }
 
 private func expect(
-    _ zone: TZ.Zone,
+    _ zone: IANA.TZ.Zone,
     _ seconds: Int64,
     _ offset: Int,
     _ abbreviation: String,
@@ -20,16 +20,16 @@ private func expect(
     #expect(found.isDaylightSaving == daylight, sourceLocation: sourceLocation)
 }
 
-enum `TZ.Observance Tests` {}
+enum `IANA.TZ.Observance Tests` {}
 
-extension `TZ.Observance Tests` {
+extension `IANA.TZ.Observance Tests` {
     @Suite struct Test {
         @Suite struct Unit {}
         @Suite struct `Edge Case` {}
     }
 }
 
-extension `TZ.Observance Tests`.Test.Unit {
+extension `IANA.TZ.Observance Tests`.Test.Unit {
 
     @Test
     func `Brussels and Amsterdam change to summer time at 01:00 UTC`() {
@@ -93,7 +93,7 @@ extension `TZ.Observance Tests`.Test.Unit {
     func `São Paulo has kept standard time since 2019`() {
         expect(.america.saoPaulo, 1_543_622_400, -7_200, "-02", daylight: true)
         expect(.america.saoPaulo, 1_796_083_200, -10_800, "-03", daylight: false)
-        #expect(TZ.Zone.america.saoPaulo.recurrence.daylight == nil)
+        #expect(IANA.TZ.Zone.america.saoPaulo.recurrence.daylight == nil)
     }
 
     @Test
@@ -102,15 +102,15 @@ extension `TZ.Observance Tests`.Test.Unit {
         expect(.africa.casablanca, 1_780_272_000, 3_600, "+01", daylight: false)
         expect(.africa.casablanca, 1_789_865_999, 3_600, "+01", daylight: false)
         expect(.africa.casablanca, 1_789_866_000, 0, "+00", daylight: false)
-        #expect(TZ.Zone.africa.casablanca.recurrence.daylight == nil)
+        #expect(IANA.TZ.Zone.africa.casablanca.recurrence.daylight == nil)
     }
 }
 
-extension `TZ.Observance Tests`.Test.`Edge Case` {
+extension `IANA.TZ.Observance Tests`.Test.`Edge Case` {
 
     @Test
     func `after the last transition the recurrence gives the offset`() {
-        let last = TZ.Zone.america.newYork.transitions.last
+        let last = IANA.TZ.Zone.america.newYork.transitions.last
         #expect(last.map { $0.instant < Time.Instant(secondsSinceUnixEpoch: 4_108_690_800) } == true)
         expect(.america.newYork, 4_108_690_799, -18_000, "EST", daylight: false)
         expect(.america.newYork, 4_108_690_800, -14_400, "EDT", daylight: true)
@@ -120,7 +120,7 @@ extension `TZ.Observance Tests`.Test.`Edge Case` {
 
     @Test
     func `the recurrence agrees with the last transition of every zone`() {
-        for zone in TZ.Zone.allCases {
+        for zone in IANA.TZ.Zone.allCases {
             if let last = zone.transitions.last {
                 #expect(zone.recurrence.observance(at: last.instant) == last.observance, "\(zone)")
             } else {
@@ -131,7 +131,7 @@ extension `TZ.Observance Tests`.Test.`Edge Case` {
 
     @Test
     func `before the first transition the initial observance holds`() {
-        for zone in TZ.Zone.allCases {
+        for zone in IANA.TZ.Zone.allCases {
             guard let first = zone.transitions.first else { continue }
             let before = Time.Instant(secondsSinceUnixEpoch: first.instant.seconds - 1)
             #expect(zone.observance(at: before) == zone.initial, "\(zone)")
@@ -149,6 +149,6 @@ extension `TZ.Observance Tests`.Test.`Edge Case` {
     @Test
     func `a rule reads the offset of the zone`() {
         let instant = Time.Instant(secondsSinceUnixEpoch: 1_774_746_000)
-        #expect(TZ.Zone.europe.amsterdam.rule.offset(at: instant) == .seconds(7_200))
+        #expect(IANA.TZ.Zone.europe.amsterdam.rule.offset(at: instant) == .seconds(7_200))
     }
 }

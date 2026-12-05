@@ -1,8 +1,8 @@
 internal import Calendar_Gregorian
 internal import Time
 
-extension TZ.Zone.Record {
-    static let europeAndorra = TZ.Zone.Record(
+extension IANA.TZ.Zone.Record {
+    static let europeAndorra = IANA.TZ.Zone.Record(
         name: "Europe/Andorra",
         observances: [
             .init(offset: .seconds(364), isDaylightSaving: false, abbreviation: "LMT"),
@@ -30,7 +30,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeAstrakhan = TZ.Zone.Record(
+    static let europeAstrakhan = IANA.TZ.Zone.Record(
         name: "Europe/Astrakhan",
         observances: [
             .init(offset: .seconds(11532), isDaylightSaving: false, abbreviation: "LMT"),
@@ -57,7 +57,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(14400), isDaylightSaving: false, abbreviation: "+04"), daylight: nil)
     )
 
-    static let europeAthens = TZ.Zone.Record(
+    static let europeAthens = IANA.TZ.Zone.Record(
         name: "Europe/Athens",
         observances: [
             .init(offset: .seconds(5692), isDaylightSaving: false, abbreviation: "LMT"),
@@ -92,7 +92,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeBelgrade = TZ.Zone.Record(
+    static let europeBelgrade = IANA.TZ.Zone.Record(
         name: "Europe/Belgrade",
         observances: [
             .init(offset: .seconds(4920), isDaylightSaving: false, abbreviation: "LMT"),
@@ -120,7 +120,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeBerlin = TZ.Zone.Record(
+    static let europeBerlin = IANA.TZ.Zone.Record(
         name: "Europe/Berlin",
         observances: [
             .init(offset: .seconds(3208), isDaylightSaving: false, abbreviation: "LMT"),
@@ -153,7 +153,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeBrussels = TZ.Zone.Record(
+    static let europeBrussels = IANA.TZ.Zone.Record(
         name: "Europe/Brussels",
         observances: [
             .init(offset: .seconds(1050), isDaylightSaving: false, abbreviation: "LMT"),
@@ -196,7 +196,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeBucharest = TZ.Zone.Record(
+    static let europeBucharest = IANA.TZ.Zone.Record(
         name: "Europe/Bucharest",
         observances: [
             .init(offset: .seconds(6264), isDaylightSaving: false, abbreviation: "LMT"),
@@ -229,7 +229,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeBudapest = TZ.Zone.Record(
+    static let europeBudapest = IANA.TZ.Zone.Record(
         name: "Europe/Budapest",
         observances: [
             .init(offset: .seconds(4580), isDaylightSaving: false, abbreviation: "LMT"),
@@ -262,7 +262,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeChisinau = TZ.Zone.Record(
+    static let europeChisinau = IANA.TZ.Zone.Record(
         name: "Europe/Chisinau",
         observances: [
             .init(offset: .seconds(6920), isDaylightSaving: false, abbreviation: "LMT"),
@@ -309,7 +309,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeDublin = TZ.Zone.Record(
+    static let europeDublin = IANA.TZ.Zone.Record(
         name: "Europe/Dublin",
         observances: [
             .init(offset: .seconds(-1521), isDaylightSaving: false, abbreviation: "LMT"),
@@ -361,7 +361,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeGibraltar = TZ.Zone.Record(
+    static let europeGibraltar = IANA.TZ.Zone.Record(
         name: "Europe/Gibraltar",
         observances: [
             .init(offset: .seconds(-1284), isDaylightSaving: false, abbreviation: "LMT"),
@@ -405,7 +405,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeHelsinki = TZ.Zone.Record(
+    static let europeHelsinki = IANA.TZ.Zone.Record(
         name: "Europe/Helsinki",
         observances: [
             .init(offset: .seconds(5989), isDaylightSaving: false, abbreviation: "LMT"),
@@ -434,7 +434,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeIstanbul = TZ.Zone.Record(
+    static let europeIstanbul = IANA.TZ.Zone.Record(
         name: "Europe/Istanbul",
         observances: [
             .init(offset: .seconds(6952), isDaylightSaving: false, abbreviation: "LMT"),
@@ -471,7 +471,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(10800), isDaylightSaving: false, abbreviation: "+03"), daylight: nil)
     )
 
-    static let europeKaliningrad = TZ.Zone.Record(
+    static let europeKaliningrad = IANA.TZ.Zone.Record(
         name: "Europe/Kaliningrad",
         observances: [
             .init(offset: .seconds(4920), isDaylightSaving: false, abbreviation: "LMT"),
@@ -504,7 +504,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(7200), isDaylightSaving: false, abbreviation: "EET"), daylight: nil)
     )
 
-    static let europeKirov = TZ.Zone.Record(
+    static let europeKirov = IANA.TZ.Zone.Record(
         name: "Europe/Kirov",
         observances: [
             .init(offset: .seconds(11928), isDaylightSaving: false, abbreviation: "LMT"),
@@ -533,7 +533,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(10800), isDaylightSaving: false, abbreviation: "MSK"), daylight: nil)
     )
 
-    static let europeKyiv = TZ.Zone.Record(
+    static let europeKyiv = IANA.TZ.Zone.Record(
         name: "Europe/Kyiv",
         observances: [
             .init(offset: .seconds(7324), isDaylightSaving: false, abbreviation: "LMT"),
@@ -567,7 +567,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeLisbon = TZ.Zone.Record(
+    static let europeLisbon = IANA.TZ.Zone.Record(
         name: "Europe/Lisbon",
         observances: [
             .init(offset: .seconds(-2205), isDaylightSaving: false, abbreviation: "LMT"),
@@ -615,7 +615,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeLondon = TZ.Zone.Record(
+    static let europeLondon = IANA.TZ.Zone.Record(
         name: "Europe/London",
         observances: [
             .init(offset: .seconds(-75), isDaylightSaving: false, abbreviation: "LMT"),
@@ -666,7 +666,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeMadrid = TZ.Zone.Record(
+    static let europeMadrid = IANA.TZ.Zone.Record(
         name: "Europe/Madrid",
         observances: [
             .init(offset: .seconds(-884), isDaylightSaving: false, abbreviation: "LMT"),
@@ -705,7 +705,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeMalta = TZ.Zone.Record(
+    static let europeMalta = IANA.TZ.Zone.Record(
         name: "Europe/Malta",
         observances: [
             .init(offset: .seconds(3484), isDaylightSaving: false, abbreviation: "LMT"),
@@ -742,7 +742,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeMinsk = TZ.Zone.Record(
+    static let europeMinsk = IANA.TZ.Zone.Record(
         name: "Europe/Minsk",
         observances: [
             .init(offset: .seconds(6616), isDaylightSaving: false, abbreviation: "LMT"),
@@ -774,7 +774,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(10800), isDaylightSaving: false, abbreviation: "+03"), daylight: nil)
     )
 
-    static let europeMoscow = TZ.Zone.Record(
+    static let europeMoscow = IANA.TZ.Zone.Record(
         name: "Europe/Moscow",
         observances: [
             .init(offset: .seconds(9017), isDaylightSaving: false, abbreviation: "LMT"),
@@ -810,7 +810,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(10800), isDaylightSaving: false, abbreviation: "MSK"), daylight: nil)
     )
 
-    static let europeParis = TZ.Zone.Record(
+    static let europeParis = IANA.TZ.Zone.Record(
         name: "Europe/Paris",
         observances: [
             .init(offset: .seconds(561), isDaylightSaving: false, abbreviation: "LMT"),
@@ -853,7 +853,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europePrague = TZ.Zone.Record(
+    static let europePrague = IANA.TZ.Zone.Record(
         name: "Europe/Prague",
         observances: [
             .init(offset: .seconds(3464), isDaylightSaving: false, abbreviation: "LMT"),
@@ -887,7 +887,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeRiga = TZ.Zone.Record(
+    static let europeRiga = IANA.TZ.Zone.Record(
         name: "Europe/Riga",
         observances: [
             .init(offset: .seconds(5794), isDaylightSaving: false, abbreviation: "LMT"),
@@ -924,7 +924,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeRome = TZ.Zone.Record(
+    static let europeRome = IANA.TZ.Zone.Record(
         name: "Europe/Rome",
         observances: [
             .init(offset: .seconds(2996), isDaylightSaving: false, abbreviation: "LMT"),
@@ -962,7 +962,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeSamara = TZ.Zone.Record(
+    static let europeSamara = IANA.TZ.Zone.Record(
         name: "Europe/Samara",
         observances: [
             .init(offset: .seconds(12020), isDaylightSaving: false, abbreviation: "LMT"),
@@ -990,7 +990,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(14400), isDaylightSaving: false, abbreviation: "+04"), daylight: nil)
     )
 
-    static let europeSaratov = TZ.Zone.Record(
+    static let europeSaratov = IANA.TZ.Zone.Record(
         name: "Europe/Saratov",
         observances: [
             .init(offset: .seconds(11058), isDaylightSaving: false, abbreviation: "LMT"),
@@ -1017,7 +1017,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(14400), isDaylightSaving: false, abbreviation: "+04"), daylight: nil)
     )
 
-    static let europeSimferopol = TZ.Zone.Record(
+    static let europeSimferopol = IANA.TZ.Zone.Record(
         name: "Europe/Simferopol",
         observances: [
             .init(offset: .seconds(8184), isDaylightSaving: false, abbreviation: "LMT"),
@@ -1051,7 +1051,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(10800), isDaylightSaving: false, abbreviation: "MSK"), daylight: nil)
     )
 
-    static let europeSofia = TZ.Zone.Record(
+    static let europeSofia = IANA.TZ.Zone.Record(
         name: "Europe/Sofia",
         observances: [
             .init(offset: .seconds(5596), isDaylightSaving: false, abbreviation: "LMT"),
@@ -1083,7 +1083,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeTallinn = TZ.Zone.Record(
+    static let europeTallinn = IANA.TZ.Zone.Record(
         name: "Europe/Tallinn",
         observances: [
             .init(offset: .seconds(5940), isDaylightSaving: false, abbreviation: "LMT"),
@@ -1119,7 +1119,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeTirane = TZ.Zone.Record(
+    static let europeTirane = IANA.TZ.Zone.Record(
         name: "Europe/Tirane",
         observances: [
             .init(offset: .seconds(4760), isDaylightSaving: false, abbreviation: "LMT"),
@@ -1150,7 +1150,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeUlyanovsk = TZ.Zone.Record(
+    static let europeUlyanovsk = IANA.TZ.Zone.Record(
         name: "Europe/Ulyanovsk",
         observances: [
             .init(offset: .seconds(11616), isDaylightSaving: false, abbreviation: "LMT"),
@@ -1180,7 +1180,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(14400), isDaylightSaving: false, abbreviation: "+04"), daylight: nil)
     )
 
-    static let europeVienna = TZ.Zone.Record(
+    static let europeVienna = IANA.TZ.Zone.Record(
         name: "Europe/Vienna",
         observances: [
             .init(offset: .seconds(3921), isDaylightSaving: false, abbreviation: "LMT"),
@@ -1212,7 +1212,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeVilnius = TZ.Zone.Record(
+    static let europeVilnius = IANA.TZ.Zone.Record(
         name: "Europe/Vilnius",
         observances: [
             .init(offset: .seconds(6076), isDaylightSaving: false, abbreviation: "LMT"),
@@ -1249,7 +1249,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeVolgograd = TZ.Zone.Record(
+    static let europeVolgograd = IANA.TZ.Zone.Record(
         name: "Europe/Volgograd",
         observances: [
             .init(offset: .seconds(10660), isDaylightSaving: false, abbreviation: "LMT"),
@@ -1279,7 +1279,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(10800), isDaylightSaving: false, abbreviation: "MSK"), daylight: nil)
     )
 
-    static let europeWarsaw = TZ.Zone.Record(
+    static let europeWarsaw = IANA.TZ.Zone.Record(
         name: "Europe/Warsaw",
         observances: [
             .init(offset: .seconds(5040), isDaylightSaving: false, abbreviation: "LMT"),
@@ -1318,7 +1318,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let europeZurich = TZ.Zone.Record(
+    static let europeZurich = IANA.TZ.Zone.Record(
         name: "Europe/Zurich",
         observances: [
             .init(offset: .seconds(2048), isDaylightSaving: false, abbreviation: "LMT"),

@@ -1,8 +1,8 @@
 internal import Calendar_Gregorian
 internal import Time
 
-extension TZ.Zone.Record {
-    static let australiaAdelaide = TZ.Zone.Record(
+extension IANA.TZ.Zone.Record {
+    static let australiaAdelaide = IANA.TZ.Zone.Record(
         name: "Australia/Adelaide",
         observances: [
             .init(offset: .seconds(33260), isDaylightSaving: false, abbreviation: "LMT"),
@@ -39,7 +39,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let australiaBrisbane = TZ.Zone.Record(
+    static let australiaBrisbane = IANA.TZ.Zone.Record(
         name: "Australia/Brisbane",
         observances: [
             .init(offset: .seconds(36728), isDaylightSaving: false, abbreviation: "LMT"),
@@ -57,7 +57,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(36000), isDaylightSaving: false, abbreviation: "AEST"), daylight: nil)
     )
 
-    static let australiaBrokenHill = TZ.Zone.Record(
+    static let australiaBrokenHill = IANA.TZ.Zone.Record(
         name: "Australia/Broken_Hill",
         observances: [
             .init(offset: .seconds(33948), isDaylightSaving: false, abbreviation: "LMT"),
@@ -95,7 +95,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let australiaDarwin = TZ.Zone.Record(
+    static let australiaDarwin = IANA.TZ.Zone.Record(
         name: "Australia/Darwin",
         observances: [
             .init(offset: .seconds(31400), isDaylightSaving: false, abbreviation: "LMT"),
@@ -113,7 +113,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(34200), isDaylightSaving: false, abbreviation: "ACST"), daylight: nil)
     )
 
-    static let australiaEucla = TZ.Zone.Record(
+    static let australiaEucla = IANA.TZ.Zone.Record(
         name: "Australia/Eucla",
         observances: [
             .init(offset: .seconds(30928), isDaylightSaving: false, abbreviation: "LMT"),
@@ -131,7 +131,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(31500), isDaylightSaving: false, abbreviation: "+0845"), daylight: nil)
     )
 
-    static let australiaHobart = TZ.Zone.Record(
+    static let australiaHobart = IANA.TZ.Zone.Record(
         name: "Australia/Hobart",
         observances: [
             .init(offset: .seconds(35356), isDaylightSaving: false, abbreviation: "LMT"),
@@ -170,7 +170,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let australiaLindeman = TZ.Zone.Record(
+    static let australiaLindeman = IANA.TZ.Zone.Record(
         name: "Australia/Lindeman",
         observances: [
             .init(offset: .seconds(35756), isDaylightSaving: false, abbreviation: "LMT"),
@@ -188,7 +188,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(36000), isDaylightSaving: false, abbreviation: "AEST"), daylight: nil)
     )
 
-    static let australiaLordHowe = TZ.Zone.Record(
+    static let australiaLordHowe = IANA.TZ.Zone.Record(
         name: "Australia/Lord_Howe",
         observances: [
             .init(offset: .seconds(38180), isDaylightSaving: false, abbreviation: "LMT"),
@@ -222,7 +222,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let australiaMelbourne = TZ.Zone.Record(
+    static let australiaMelbourne = IANA.TZ.Zone.Record(
         name: "Australia/Melbourne",
         observances: [
             .init(offset: .seconds(34792), isDaylightSaving: false, abbreviation: "LMT"),
@@ -258,7 +258,7 @@ extension TZ.Zone.Record {
         )
     )
 
-    static let australiaPerth = TZ.Zone.Record(
+    static let australiaPerth = IANA.TZ.Zone.Record(
         name: "Australia/Perth",
         observances: [
             .init(offset: .seconds(27804), isDaylightSaving: false, abbreviation: "LMT"),
@@ -276,7 +276,7 @@ extension TZ.Zone.Record {
         recurrence: .init(standard: .init(offset: .seconds(28800), isDaylightSaving: false, abbreviation: "AWST"), daylight: nil)
     )
 
-    static let australiaSydney = TZ.Zone.Record(
+    static let australiaSydney = IANA.TZ.Zone.Record(
         name: "Australia/Sydney",
         observances: [
             .init(offset: .seconds(36292), isDaylightSaving: false, abbreviation: "LMT"),

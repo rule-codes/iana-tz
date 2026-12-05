@@ -2,7 +2,7 @@ internal import Calendar
 public import Calendar_Gregorian
 internal import Time
 
-extension TZ.Recurrence {
+extension IANA.TZ.Recurrence {
     public struct Rule {
         public let month: Calendar.Gregorian.Month
         public let week: Week
@@ -18,7 +18,7 @@ extension TZ.Recurrence {
     }
 }
 
-extension TZ.Recurrence.Rule {
+extension IANA.TZ.Recurrence.Rule {
     public func date(in year: Calendar.Gregorian.Year) -> Calendar.Gregorian.Date? {
         let days = Calendar.Gregorian.daysInMonth(year, month)
         let target = weekday.number
@@ -60,6 +60,6 @@ extension Calendar.Gregorian.Weekday {
     }
 }
 
-extension TZ.Recurrence.Rule: Sendable {}
-extension TZ.Recurrence.Rule: Equatable {}
-extension TZ.Recurrence.Rule: Hashable {}
+extension IANA.TZ.Recurrence.Rule: Sendable {}
+extension IANA.TZ.Recurrence.Rule: Equatable {}
+extension IANA.TZ.Recurrence.Rule: Hashable {}
