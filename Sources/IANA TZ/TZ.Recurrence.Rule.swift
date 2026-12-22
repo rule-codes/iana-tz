@@ -56,7 +56,7 @@ extension IANA.TZ.Recurrence.Rule {
 
 extension Calendar.Gregorian.Week.Day {
     fileprivate var number: Int {
-        Calendar.Gregorian.Week.Day.allCases.firstIndex(of: self) ?? 0
+        Calendar.Gregorian.Week.Day.allCases.prefix { $0 != self }.count
     }
 }
 

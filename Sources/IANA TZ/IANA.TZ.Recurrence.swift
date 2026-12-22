@@ -19,18 +19,18 @@ extension IANA.TZ.Recurrence {
         guard let daylight else { return standard }
         let date = Calendar.Gregorian.Moment(instant).date
         var latest: (at: Time.Instant, after: IANA.TZ.Observance)?
+        func consider(_ change: Time.Instant?, _ after: IANA.TZ.Observance) {
+            guard let change, change <= instant else { return }
+            if let latest, latest.at >= change { return }
+            latest = (at: change, after: after)
+        }
         for shift in -1...1 {
             guard let year = date.year(shifted: shift) else { continue }
-            let starts = daylight.start.instant(in: year, offset: standard.offset)
-            if let at = starts, at <= instant, latest.map({ $0.at < at }) ?? true {
-                latest = (at: at, after: daylight.observance)
-            }
-            let ends = daylight.end.instant(in: year, offset: daylight.observance.offset)
-            if let at = ends, at <= instant, latest.map({ $0.at < at }) ?? true {
-                latest = (at: at, after: standard)
-            }
+            consider(daylight.start.instant(in: year, offset: standard.offset), daylight.observance)
+            consider(daylight.end.instant(in: year, offset: daylight.observance.offset), standard)
         }
-        return latest?.after ?? standard
+        guard let latest else { return standard }
+        return latest.after
     }
 }
 
