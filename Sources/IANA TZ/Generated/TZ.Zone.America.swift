@@ -152,3 +152,6 @@ extension IANA.TZ.Zone.America {
     public var yakutat: IANA.TZ.Zone { .init(index: 139) }
     public var yellowknife: IANA.TZ.Zone { .init(index: 59) }
 }
+
+extension IANA.TZ.Zone.America: Swift.Equatable {}
+extension IANA.TZ.Zone.America: Swift.Hashable {}

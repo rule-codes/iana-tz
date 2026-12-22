@@ -16,3 +16,6 @@ extension IANA.TZ.Zone.Indian {
     public var mayotte: IANA.TZ.Zone { .init(index: 13) }
     public var reunion: IANA.TZ.Zone { .init(index: 166) }
 }
+
+extension IANA.TZ.Zone.Indian: Swift.Equatable {}
+extension IANA.TZ.Zone.Indian: Swift.Hashable {}

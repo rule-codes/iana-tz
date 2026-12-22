@@ -104,3 +104,6 @@ extension IANA.TZ.Zone.Asia {
     public var yekaterinburg: IANA.TZ.Zone { .init(index: 220) }
     public var yerevan: IANA.TZ.Zone { .init(index: 221) }
 }
+
+extension IANA.TZ.Zone.Asia: Swift.Equatable {}
+extension IANA.TZ.Zone.Asia: Swift.Hashable {}

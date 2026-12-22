@@ -69,3 +69,6 @@ extension IANA.TZ.Zone.Europe {
     public var zaporozhye: IANA.TZ.Zone { .init(index: 286) }
     public var zurich: IANA.TZ.Zone { .init(index: 308) }
 }
+
+extension IANA.TZ.Zone.Europe: Swift.Equatable {}
+extension IANA.TZ.Zone.Europe: Swift.Hashable {}

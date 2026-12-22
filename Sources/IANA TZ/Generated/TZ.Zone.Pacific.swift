@@ -49,3 +49,6 @@ extension IANA.TZ.Zone.Pacific {
     public var wallis: IANA.TZ.Zone { .init(index: 343) }
     public var yap: IANA.TZ.Zone { .init(index: 340) }
 }
+
+extension IANA.TZ.Zone.Pacific: Swift.Equatable {}
+extension IANA.TZ.Zone.Pacific: Swift.Hashable {}

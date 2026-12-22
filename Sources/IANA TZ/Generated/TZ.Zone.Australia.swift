@@ -28,3 +28,6 @@ extension IANA.TZ.Zone.Australia {
     public var west: IANA.TZ.Zone { .init(index: 239) }
     public var yancowinna: IANA.TZ.Zone { .init(index: 232) }
 }
+
+extension IANA.TZ.Zone.Australia: Swift.Equatable {}
+extension IANA.TZ.Zone.Australia: Swift.Hashable {}

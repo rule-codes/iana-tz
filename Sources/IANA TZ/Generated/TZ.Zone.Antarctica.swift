@@ -17,3 +17,6 @@ extension IANA.TZ.Zone.Antarctica {
     public var troll: IANA.TZ.Zone { .init(index: 146) }
     public var vostok: IANA.TZ.Zone { .init(index: 147) }
 }
+
+extension IANA.TZ.Zone.Antarctica: Swift.Equatable {}
+extension IANA.TZ.Zone.Antarctica: Swift.Hashable {}

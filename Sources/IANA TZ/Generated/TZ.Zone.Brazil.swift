@@ -9,3 +9,6 @@ extension IANA.TZ.Zone.Brazil {
     public var east: IANA.TZ.Zone { .init(index: 127) }
     public var west: IANA.TZ.Zone { .init(index: 92) }
 }
+
+extension IANA.TZ.Zone.Brazil: Swift.Equatable {}
+extension IANA.TZ.Zone.Brazil: Swift.Hashable {}

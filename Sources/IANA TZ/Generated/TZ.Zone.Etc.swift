@@ -40,3 +40,6 @@ extension IANA.TZ.Zone.Etc {
     public var utc: IANA.TZ.Zone { .init(index: 270) }
     public var zulu: IANA.TZ.Zone { .init(index: 270) }
 }
+
+extension IANA.TZ.Zone.Etc: Swift.Equatable {}
+extension IANA.TZ.Zone.Etc: Swift.Hashable {}

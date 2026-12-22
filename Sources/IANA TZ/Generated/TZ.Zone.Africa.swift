@@ -59,3 +59,6 @@ extension IANA.TZ.Zone.Africa {
     public var tunis: IANA.TZ.Zone { .init(index: 17) }
     public var windhoek: IANA.TZ.Zone { .init(index: 18) }
 }
+
+extension IANA.TZ.Zone.Africa: Swift.Equatable {}
+extension IANA.TZ.Zone.Africa: Swift.Hashable {}

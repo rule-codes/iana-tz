@@ -17,3 +17,6 @@ extension IANA.TZ.Zone.US {
     public var pacific: IANA.TZ.Zone { .init(index: 89) }
     public var samoa: IANA.TZ.Zone { .init(index: 337) }
 }
+
+extension IANA.TZ.Zone.US: Swift.Equatable {}
+extension IANA.TZ.Zone.US: Swift.Hashable {}

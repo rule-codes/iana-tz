@@ -18,3 +18,6 @@ extension IANA.TZ.Zone.America.Argentina {
     public var tucuman: IANA.TZ.Zone { .init(index: 32) }
     public var ushuaia: IANA.TZ.Zone { .init(index: 33) }
 }
+
+extension IANA.TZ.Zone.America.Argentina: Swift.Equatable {}
+extension IANA.TZ.Zone.America.Argentina: Swift.Hashable {}

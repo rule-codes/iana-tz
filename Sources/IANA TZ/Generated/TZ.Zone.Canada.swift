@@ -13,3 +13,6 @@ extension IANA.TZ.Zone.Canada {
     public var saskatchewan: IANA.TZ.Zone { .init(index: 121) }
     public var yukon: IANA.TZ.Zone { .init(index: 137) }
 }
+
+extension IANA.TZ.Zone.Canada: Swift.Equatable {}
+extension IANA.TZ.Zone.Canada: Swift.Hashable {}

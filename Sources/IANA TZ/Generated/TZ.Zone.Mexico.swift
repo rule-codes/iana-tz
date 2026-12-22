@@ -8,3 +8,6 @@ extension IANA.TZ.Zone.Mexico {
     public var bajaSur: IANA.TZ.Zone { .init(index: 95) }
     public var general: IANA.TZ.Zone { .init(index: 99) }
 }
+
+extension IANA.TZ.Zone.Mexico: Swift.Equatable {}
+extension IANA.TZ.Zone.Mexico: Swift.Hashable {}

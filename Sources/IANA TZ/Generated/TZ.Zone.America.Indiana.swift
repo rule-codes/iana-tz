@@ -13,3 +13,6 @@ extension IANA.TZ.Zone.America.Indiana {
     public var vincennes: IANA.TZ.Zone { .init(index: 79) }
     public var winamac: IANA.TZ.Zone { .init(index: 80) }
 }
+
+extension IANA.TZ.Zone.America.Indiana: Swift.Equatable {}
+extension IANA.TZ.Zone.America.Indiana: Swift.Hashable {}

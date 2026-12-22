@@ -17,3 +17,6 @@ extension IANA.TZ.Zone.Atlantic {
     public var stanley: IANA.TZ.Zone { .init(index: 229) }
     public var stHelena: IANA.TZ.Zone { .init(index: 0) }
 }
+
+extension IANA.TZ.Zone.Atlantic: Swift.Equatable {}
+extension IANA.TZ.Zone.Atlantic: Swift.Hashable {}
