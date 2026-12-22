@@ -15,13 +15,41 @@
             let moment = try Calendar.Gregorian.Moment(year: 2026, month: .july, day: 2, hour: 9, minute: 30)
             let date = try Calendar.Gregorian.Date(year: 2026, month: .july, day: 2)
             _ = try instant.gregorian(in: zone)
-            Self.record("Time.Instant.gregorian(in:)", expected: 1) { Benchmark.consume(try? instant.gregorian(in: zone)) }
-            Self.record("Calendar.Moment.instant(in:)", expected: 1) { Benchmark.consume(try? moment.instant(in: zone)) }
-            Self.record("Calendar.Gregorian.Date.today(in:at:)", expected: 1) {
-                Benchmark.consume(try? Calendar.Gregorian.Date.today(in: zone, at: instant))
+            Self.record("Time.Instant.gregorian(in:)", expected: 1) {
+                do throws(Calendar.Gregorian.Conversion.Error) {
+                    Benchmark.consume(try instant.gregorian(in: zone))
+                } catch {
+                    Issue.record(error)
+                }
             }
-            Self.record("Calendar.Gregorian.Date.start(in:)", expected: 1) { Benchmark.consume(try? date.start(in: zone)) }
-            Self.record("Calendar.Gregorian.Date.instants(in:)", expected: 1) { Benchmark.consume(try? date.instants(in: zone)) }
+            Self.record("Calendar.Moment.instant(in:)", expected: 1) {
+                do throws(Calendar.Gregorian.Conversion.Error) {
+                    Benchmark.consume(try moment.instant(in: zone))
+                } catch {
+                    Issue.record(error)
+                }
+            }
+            Self.record("Calendar.Gregorian.Date.today(in:at:)", expected: 1) {
+                do throws(Calendar.Gregorian.Conversion.Error) {
+                    Benchmark.consume(try Calendar.Gregorian.Date.today(in: zone, at: instant))
+                } catch {
+                    Issue.record(error)
+                }
+            }
+            Self.record("Calendar.Gregorian.Date.start(in:)", expected: 1) {
+                do throws(Calendar.Gregorian.Conversion.Error) {
+                    Benchmark.consume(try date.start(in: zone))
+                } catch {
+                    Issue.record(error)
+                }
+            }
+            Self.record("Calendar.Gregorian.Date.instants(in:)", expected: 1) {
+                do throws(Calendar.Gregorian.Conversion.Error) {
+                    Benchmark.consume(try date.instants(in: zone))
+                } catch {
+                    Issue.record(error)
+                }
+            }
         }
 
         // CEILING: A recurrence builds the changes of three years, so its call allocates a few arrays.
